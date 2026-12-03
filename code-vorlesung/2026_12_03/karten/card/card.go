@@ -1,8 +1,13 @@
 package card
 
 import (
+<<<<<<< HEAD
 	"2026_11_27/karten/rank"
 	"2026_11_27/karten/suit"
+=======
+	"2026_12_03/karten/rank"
+	"2026_12_03/karten/suit"
+>>>>>>> eb6e14945a6654dea6b4eef733af6af7e6578eba
 	"fmt"
 	"strings"
 )
@@ -29,7 +34,11 @@ func (c Card) String() string {
 		"┌─────────┐",
 		fmt.Sprintf("│ %-2s      │", c.Rank.String()),
 		"│         │",
+<<<<<<< HEAD
 		fmt.Sprintf("│    %s   │", c.Suit.String()),
+=======
+		fmt.Sprintf("│    %s    │", c.Suit.String()),
+>>>>>>> eb6e14945a6654dea6b4eef733af6af7e6578eba
 		"│         │",
 		fmt.Sprintf("│      %2s │", c.Rank.String()),
 		"└─────────┘",
