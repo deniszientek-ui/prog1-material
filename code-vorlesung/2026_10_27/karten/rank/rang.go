@@ -2,6 +2,7 @@ package rank
 
 import "fmt"
 
+// Rank repräsentiert den Rang einer Spielkarte.
 type Rank int
 
 const (
@@ -16,7 +17,7 @@ const (
 	Zehn
 	Bube
 	Dame
-	König
+	Koenig
 	Ass
 )
 
@@ -26,12 +27,11 @@ func (r Rank) String() string {
 	}
 
 	switch r {
-
 	case Bube:
 		return "B"
 	case Dame:
 		return "D"
-	case König:
+	case Koenig:
 		return "K"
 	case Ass:
 		return "A"
