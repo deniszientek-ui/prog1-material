@@ -25,7 +25,7 @@ func (c Card) String() string {
 		"┌─────────┐",
 		fmt.Sprintf("│ %-2s      │", c.Rank.String()),
 		"│         │",
-		fmt.Sprintf("│    %s    │", c.Suit.String()),
+		fmt.Sprintf("│    %s   │", c.Suit.String()),
 		"│         │",
 		fmt.Sprintf("│      %2s │", c.Rank.String()),
 		"└─────────┘",
