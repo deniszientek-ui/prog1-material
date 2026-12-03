@@ -4,10 +4,6 @@ import "fmt"
 
 func ExampleNew32() {
 	d := New32()
-<<<<<<< HEAD
-
-=======
->>>>>>> eb6e14945a6654dea6b4eef733af6af7e6578eba
 	fmt.Println(len(d.Cards))
 
 	c1 := d.Cards[0]

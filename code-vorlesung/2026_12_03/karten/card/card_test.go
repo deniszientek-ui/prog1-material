@@ -1,15 +1,6 @@
 package card
 
 import (
-<<<<<<< HEAD
-	"2026_11_27/karten/rank"
-	"2026_11_27/karten/suit"
-	"fmt"
-)
-
-func ExampleNew() {
-	// Beispielhafte Verwendung der Card-Struktur
-=======
 	"2026_12_03/karten/rank"
 	"2026_12_03/karten/suit"
 	"fmt"
@@ -31,7 +22,6 @@ func ExampleCard_Matches() {
 }
 
 func ExampleNew() {
->>>>>>> eb6e14945a6654dea6b4eef733af6af7e6578eba
 	c1 := New(rank.Zehn, suit.Herz)
 	c2 := New(rank.Ass, suit.Herz)
 
