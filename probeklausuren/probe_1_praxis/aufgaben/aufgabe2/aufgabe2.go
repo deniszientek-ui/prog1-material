@@ -14,19 +14,20 @@ func ExcludeStringsBetween(list []string, first, last string) []string {
 
 	Ausgabe := []string{}
 
-	pos1 := 0
-	pos2 := 0
+	pos1 := -1
+	pos2 := -1
 
 	// Position erkennen Schleife
-	for l := range len(list) {
+	for l := range list {
 		if list[l] == first {
 			pos1 = l
-		} else if list[l] == last {
+		}
+		if list[l] == last {
 			pos2 = l
 		}
 	}
 
-	for l := range len(list) {
+	for l := range list {
 		if l < pos1 {
 			Ausgabe = append(Ausgabe, list[l])
 
@@ -35,7 +36,7 @@ func ExcludeStringsBetween(list []string, first, last string) []string {
 		}
 	}
 
-	if pos1 == pos2 || pos2 < pos1 {
+	if pos1 == -1 || pos2 == -1 || pos2 < pos1 {
 		return []string{}
 	}
 
