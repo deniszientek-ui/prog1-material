@@ -32,6 +32,7 @@ func SymmetricDifference(l1, l2 []int) []int {
 		}
 	}
 	caache2 = append(l1, l2...)
+
 	// Diffrenz in die ausgabe Laden
 	for _, wert := range caache2 {
 		if !slices.Contains(caache, wert) {
