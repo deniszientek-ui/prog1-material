@@ -10,7 +10,13 @@ MAX. PUNKTE: 5
 // Dies ist dann der Fall, wenn die Farben (Suit) gleich sind und
 // der Rang größer als bei other ist.
 func (c Card) GreaterThan(other Card) bool {
-	return false
+	status := false
+
+	if c.Suit == other.Suit && c.Rank > other.Rank {
+		status = true
+	}
+
+	return status
 }
 
 type Card struct {
