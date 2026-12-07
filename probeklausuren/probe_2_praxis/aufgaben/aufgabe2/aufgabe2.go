@@ -1,5 +1,7 @@
 package aufgabe2
 
+import "unicode"
+
 /* AUFGABENSTELLUNG: Vervollständigen Sie unten stehende Funktion.
  * ERREICHBARE PUNKTE: 10
  * BEWERTUNG:
@@ -9,5 +11,13 @@ package aufgabe2
 // der aus s entsteht, indem alle Ziffern entfernt werden.
 // Alle anderen Zeichen sollen unverändert bleiben.
 func FilterDigits(s string) string {
-	return ""
+	ausgabe := ""
+
+	for _, n := range s {
+		if unicode.IsLetter(n) {
+			ausgabe += string(n)
+		}
+	}
+
+	return ausgabe
 }
