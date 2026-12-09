@@ -9,6 +9,21 @@ package aufgabe1
 // die längste Teil-Liste, mit der "list" endet und die nur gerade Zahlen enthält.
 func EvenSuffix(list []int) []int {
 	result := []int{}
-	// TODO
+	Position := len(list)
+
+	for n := range list {
+		if list[len(list)-n-1]%2 == 0 {
+			Position = len(list) - n - 1
+		} else {
+			break
+		}
+	}
+
+	for m := range list {
+		if m >= Position {
+			result = append(result, list[m])
+		}
+	}
+
 	return result
 }

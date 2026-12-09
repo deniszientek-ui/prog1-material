@@ -11,6 +11,15 @@ package aufgabe2
 // Alle anderen Zeichen sollen unverändert bleiben.
 func CollapseRepeats(s string) string {
 	result := ""
-	// TODO
+	skipper := ""
+	for _, n := range s {
+
+		if string(n) != skipper {
+			skipper = string(n)
+			result = result + string(n)
+		}
+
+	}
+
 	return result
 }
