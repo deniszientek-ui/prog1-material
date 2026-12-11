@@ -11,6 +11,16 @@ package aufgabe1
 // als sein Vorgänger ist.
 func AscendingPrefix(list []int) []int {
 	result := []int{}
-	// TODO
+	if len(list) == 0 {
+		return result
+	}
+
+	for m := range list {
+		if m == len(list)-1 || list[m] >= list[m+1] {
+			result = append(result, list[m])
+			break
+		}
+		result = append(result, list[m])
+	}
 	return result
 }

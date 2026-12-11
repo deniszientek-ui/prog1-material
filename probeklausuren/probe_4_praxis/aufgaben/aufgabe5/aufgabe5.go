@@ -10,7 +10,19 @@ package aufgabe5
 // im Rechteck r liegt. Punkte auf dem Rand gehören zum Rechteck.
 func (r Rect) Contains(x, y int) bool {
 	result := false
-	// TODO
+	test1 := false
+	test2 := false
+
+	if x >= r.Height && x <= r.Width {
+		test1 = true
+	}
+	if y >= r.Height && y <= r.Width {
+		test2 = true
+	}
+	if test1 && test2 {
+		result = true
+	}
+
 	return result
 }
 

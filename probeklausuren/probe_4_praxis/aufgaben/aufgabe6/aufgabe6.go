@@ -1,5 +1,7 @@
 package aufgabe6
 
+import "slices"
+
 /* AUFGABENSTELLUNG: Vervollständigen Sie die unten stehende Funktion.
  * ERREICHBARE PUNKTE: 10
  * BEWERTUNG:
@@ -10,7 +12,12 @@ package aufgabe6
 // falls also beide Listen dieselben Elemente gleich oft enthalten.
 // Die Reihenfolge der Elemente spielt dabei keine Rolle.
 func SameElements(l1, l2 []int) bool {
-	result := false
-	// TODO
+	result := true
+	for n := range l1 {
+
+		if !slices.Contains(l2, l1[n]) {
+			return false
+		}
+	}
 	return result
 }

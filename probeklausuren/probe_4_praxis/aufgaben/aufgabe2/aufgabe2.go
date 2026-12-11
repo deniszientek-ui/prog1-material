@@ -11,6 +11,8 @@ package aufgabe2
 // Hat s eine ungerade Länge, bleibt das letzte Zeichen an seiner Stelle.
 func SwapPairs(s string) string {
 	result := ""
-	// TODO
+	for i := 0; i+1 < len(s); i += 2 {
+		result = s[i+1:i+2] + s[i:i+1]
+	}
 	return result
 }
