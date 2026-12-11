@@ -13,10 +13,10 @@ func (r Rect) Contains(x, y int) bool {
 	test1 := false
 	test2 := false
 
-	if x >= r.Height && x <= r.Width {
+	if x >= r.X && x <= r.X+r.Width {
 		test1 = true
 	}
-	if y >= r.Height && y <= r.Width {
+	if y >= r.Y && y <= r.Y+r.Height {
 		test2 = true
 	}
 	if test1 && test2 {

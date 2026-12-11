@@ -13,6 +13,13 @@ package aufgabe4
 // Positionen, die es in list nicht gibt, sollen ignoriert werden.
 func PickElements(list, positions []int) []int {
 	result := []int{}
-	// TODO
+
+	for _, p := range positions {
+		if p < 0 || p >= len(list) {
+			continue
+		}
+		result = append(result, list[p])
+	}
 	return result
+
 }

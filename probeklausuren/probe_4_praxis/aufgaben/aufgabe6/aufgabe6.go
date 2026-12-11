@@ -12,12 +12,9 @@ import "slices"
 // falls also beide Listen dieselben Elemente gleich oft enthalten.
 // Die Reihenfolge der Elemente spielt dabei keine Rolle.
 func SameElements(l1, l2 []int) bool {
-	result := true
-	for n := range l1 {
-
-		if !slices.Contains(l2, l1[n]) {
-			return false
-		}
-	}
-	return result
+	a := slices.Clone(l1)
+	b := slices.Clone(l2)
+	slices.Sort(a)
+	slices.Sort(b)
+	return slices.Equal(a, b)
 }
