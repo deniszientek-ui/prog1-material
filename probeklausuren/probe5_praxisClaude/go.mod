@@ -1,3 +1,3 @@
-module probe4
+module probe5
 
 go 1.27.4

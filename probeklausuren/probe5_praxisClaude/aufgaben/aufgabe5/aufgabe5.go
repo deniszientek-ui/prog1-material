@@ -11,7 +11,13 @@ package aufgabe5
 // von s.Items ein neuer Eintrag mit dem Namen name und dem Bestand count
 // angefügt. count ist immer größer als 0.
 func (s *Stock) Add(name string, count int) {
-	// TODO
+	for i := range s.Items {
+		if s.Items[i].Name == name {
+			s.Items[i].Count += count
+			return
+		}
+	}
+	s.Items = append(s.Items, Item{Name: name, Count: count})
 }
 
 // Item repräsentiert einen Artikel mit seinem Bestand.

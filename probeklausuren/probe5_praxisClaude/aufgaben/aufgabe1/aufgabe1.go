@@ -11,6 +11,19 @@ package aufgabe1
 // und deren Summe höchstens "limit" beträgt.
 func LimitedPrefix(list []int, limit int) []int {
 	result := []int{}
-	// TODO
+	CurrentLimit := 0
+	for _, n := range list {
+		if limit == 0 && n == 0 {
+			result = append(result, n)
+		}
+		if CurrentLimit+n > limit {
+			break
+		}
+
+		if CurrentLimit < limit {
+			result = append(result, n)
+			CurrentLimit = CurrentLimit + n
+		}
+	}
 	return result
 }

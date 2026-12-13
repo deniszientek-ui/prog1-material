@@ -13,6 +13,14 @@ package aufgabe2
 // Am Anfang des Ergebnisses steht nie ein Punkt.
 func GroupDigits(s string) string {
 	result := ""
-	// TODO
+	for i := 0; i < len(s); i++ {
+
+		if (len(s)-i)%3 == 0 && i != 0 {
+			result += "." + string(s[i])
+
+		} else {
+			result += string(s[i])
+		}
+	}
 	return result
 }

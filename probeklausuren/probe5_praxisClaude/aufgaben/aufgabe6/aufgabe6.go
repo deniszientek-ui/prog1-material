@@ -12,6 +12,17 @@ package aufgabe6
 // Für die leere Liste soll der leere String geliefert werden.
 func MostFrequent(list []string) string {
 	result := ""
-	// TODO
+	counts := map[string]int{}
+	for _, s := range list {
+		counts[s]++
+	}
+
+	best := 0
+	for _, s := range list {
+		if counts[s] > best {
+			best = counts[s]
+			result = s
+		}
+	}
 	return result
 }

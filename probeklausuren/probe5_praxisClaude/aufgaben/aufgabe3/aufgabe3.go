@@ -12,6 +12,21 @@ package aufgabe3
 // Für die leere Liste soll 0 geliefert werden.
 func CountAboveAverage(list []int) int {
 	result := 0
-	// TODO
+	if len(list) == 0 {
+		return result
+	}
+	Num := 0
+	for m := range list {
+		Num = Num + list[m]
+	}
+
+	var Average float64 = float64(Num) / float64(len(list))
+
+	for _, n := range list {
+		if float64(n) > Average {
+			result++
+		}
+	}
+
 	return result
 }
